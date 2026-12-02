@@ -113,7 +113,8 @@ public class Student_Management {
         while ((line = br.readLine()) != null) {
             String p[] = line.split(",");
 
-            if (p[0].equals(roll)) {
+            if (p[0].equals(roll)) 
+            {
                 System.out.println("Record Found: " + line);
                 found = true;
             }
@@ -149,7 +150,6 @@ public class Student_Management {
             else
                 System.out.println("Wrong Choice");
         }
-
         sc.close();
     }
 }
