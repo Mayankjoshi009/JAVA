@@ -150,6 +150,8 @@ public class Student_Management {
             else
                 System.out.println("Wrong Choice");
         }
+
         sc.close();
     }
+    
 }
