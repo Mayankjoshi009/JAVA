@@ -3,7 +3,6 @@ class Account {
     int accountNumber;
     String accountHolderName;
     double balance;
-
     // Parent class constructor
     Account(int accountNumber, String accountHolderName, double balance) {
         this.accountNumber = accountNumber;
