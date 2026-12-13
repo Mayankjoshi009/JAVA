@@ -26,4 +26,4 @@ public class ArraySum
 
 
 
-
+# This is array sum in java.
