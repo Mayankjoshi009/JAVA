@@ -1,4 +1,5 @@
 import java.util.Scanner;
+
 public class ArraySum
 {
     public static void main(String[]args)
@@ -21,5 +22,8 @@ public class ArraySum
         System.out.println("The sum of the array elements is: " + sum);
         sc.close();
     }
-
 }
+
+
+
+# This is array sum in java.
