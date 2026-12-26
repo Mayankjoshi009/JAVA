@@ -102,6 +102,8 @@ public class BankManagement {
         c1.withdraw(25000);
         c1.displayAccountDetails();
     }
+
+
 }
 
 #This is Bank management Program ..✨️
