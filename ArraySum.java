@@ -23,7 +23,4 @@ public class ArraySum
         sc.close();
     }
 }
-
-
-
 # This is array sum in java.
